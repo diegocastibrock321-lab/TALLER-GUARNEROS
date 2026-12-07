@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Diesel Guarneros | Taller de motores, escaneo y cajas para camión pesado</title>
+  <meta name="description" content="Taller diésel. Reparación de motores Cummins, Detroit y Navistar, escaneo computarizado y cajas Eaton Fuller. Llama o escribe por WhatsApp.">
+  <meta name="theme-color" content="#121417">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Oswald:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+  <header class="nav">
+    <div class="nav__inner">
+      <a href="#inicio" class="nav__logo">DIESEL GUARNEROS</a>
+      <button class="nav__toggle" id="menu-btn" aria-expanded="false" aria-controls="menu" aria-label="Abrir menú">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav__menu" id="menu" aria-label="Principal">
+        <a href="#servicios">Servicios</a>
+        <a href="#motor-3d">Motor ISX 3D</a>
+        <a href="#evidencia">Evidencia en taller</a>
+        <a href="#contacto" class="btn btn--rojo btn--chico">Contacto rápido</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero" id="inicio">
+      <div class="wrap hero__grid">
+        <div class="hero__texto">
+          <h1>Motores, escaneo y cajas para camión pesado</h1>
+          <p class="hero__sub">Le metemos mano a Cummins ISX, Detroit y Navistar. Si el camión está parado, no se queda en el taller de más: se diagnostica con escáner, se repara lo que falla y se prueba antes de entregarlo.</p>
+          <div class="hero__botones">
+            <a class="btn btn--rojo" href="https://wa.me/+522761332394" target="_blank" rel="noopener">WhatsApp con Agustín</a>
+            <a class="btn btn--borde" href="https://wa.me/+522761024913" target="_blank" rel="noopener">WhatsApp con Nacho</a>
+          </div>
+          <p class="hero__nota">¿Prefieres llamar? Los teléfonos están en <a href="#contacto">contacto</a>.</p>
+        </div>
+
+        <aside class="scan" aria-label="Ejemplo de lectura de escáner">
+          <div class="scan__barra">Lectura de ECM</div>
+          <dl class="scan__lista">
+            <div><dt>SPN 100 / FMI 1</dt><dd class="alerta">Presión de aceite baja</dd></div>
+            <div><dt>SPN 110 / FMI 0</dt><dd class="alerta">Temperatura de refrigerante alta</dd></div>
+            <div><dt>SPN 94 / FMI 1</dt><dd>Presión de combustible baja</dd></div>
+          </dl>
+          <p class="scan__pie">Así se ve un diagnóstico: código, causa y qué revisar. Sin adivinar.</p>
+        </aside>
+      </div>
+    </section>
+
+    <!-- SERVICIOS -->
+    <section class="seccion" id="servicios">
+      <div class="wrap">
+        <h2>Lo que hacemos en el taller</h2>
+        <p class="seccion__intro">Trabajos bien hechos. Si tu falla no está aquí, mándanos mensaje y te decimos si le entramos.</p>
+
+        <div class="servicios">
+          <article class="card">
+            <h3>Reparación de motores pesados</h3>
+            <p>Cummins ISX, Detroit, Navistar y otros motores diésel de tractocamión.</p>
+            <ul>
+              <li> Reparación general de motor</li>
+              <li>Ajuste de motor y calibración de válvulas e inyectores</li>
+              <li>Cambio de camisas, pistones, anillos y metales</li>
+              <li>Revisión de turbo, bomba de aceite y sistema de enfriamiento</li>
+              <li>Prueba de encendido y de presión antes de entregar</li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <h3>Escaneo y diagnóstico electrónico</h3>
+            <p>Escáner computarizado para equipo pesado. Se sabe qué falla antes de abrir nada.</p>
+            <ul>
+              <li>Lectura y borrado de códigos de falla (SPN / FMI)</li>
+              <li>Revisión de sensores, arneses y conectores</li>
+              <li>Calibración y programación de la ECM</li>
+              <li>Fallas de potencia, humo, consumo y paros intermitentes</li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <h3>Cajas y transmisiones pesadas</h3>
+            <p>Eaton Fuller, estándar y automatizadas. Reparación y mantenimiento.</p>
+            <ul>
+              <li>Reparación completa de caja de velocidades</li>
+              <li>Cambio de embrague, collarín y disco</li>
+              <li>Cambio de baleros, sincronizadores y engranes</li>
+              <li>Diagnóstico de cajas automatizadas</li>
+              <li>Cambio de aceite y revisión de fugas</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- MOTOR 3D -->
+    <section class="seccion seccion--alt" id="motor-3d">
+      <div class="wrap">
+        <div class="motor">
+          <div class="motor__visual">
+            <img src="img/motorisx.jpg" alt="Motor Cummins ISX de camión pesado en el taller de Diesel Guarneros" style="display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;border-radius:2px">
+          </div>
+          <div class="motor__texto">
+            <h2>Explora un motor Cummins ISX en 3D</h2>
+            <p>Gira el motor, acércate y ve cómo va armado por dentro: block, cabezas, turbo y componentes. Útil para entender qué le vamos a reparar a tu unidad.</p>
+            <a class="btn btn--amarillo" href="https://sketchfab.com/3d-models/isx15-cummins-engine-f15ea418388b43c1a302ec661f9ed49b" target="_blank" rel="noopener">Ver motor ISX en 3D</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EVIDENCIA -->
+    <section class="seccion" id="evidencia">
+      <div class="wrap">
+        <h2>Evidencia en taller</h2>
+        <p class="seccion__intro">Trabajos reales, sin edición: reparaciones y diagnósticos.</p>
+
+        <div class="videos">
+          <figure class="video">
+            <video controls preload="metadata" playsinline poster="media/poster1.jpg">
+              <source src="media/garramecanica.mp4" type="video/mp4">
+              Tu navegador no puede reproducir este video.
+            </video>
+            <figcaption>FALLAS Y DIAGNOSTICO PARA SU REPARACION.</figcaption>
+          </figure>
+          <figure class="video">
+            <video controls preload="metadata" playsinline poster="media/poster2.jpg">
+              <source src="media/caja.mp4" type="video/mp4">
+              Tu navegador no puede reproducir este video.
+            </video>
+            <figcaption>MONTAJE DE TRANSMISIONES Y REPARACION DIESEL. </figcaption>
+          </figure>
+          <figure class="video">
+            <video controls preload="metadata" playsinline poster="media/poster3.jpg">
+              <source src="media/turbo.mp4" type="video/mp4">
+              Tu navegador no puede reproducir este video.
+            </video>
+            <figcaption>SERVICIO DE CAMBIO DE TURBOS DIESEL.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACTO -->
+    <section class="seccion seccion--alt" id="contacto">
+      <div class="wrap">
+        <h2>Contacto directo</h2>
+        <p class="seccion__intro">Habla con quien va a ver tu camión. Manda tu modelo de motor y la falla.</p>
+
+        <div class="contactos">
+          <article class="card">
+            <h3>Agustín Guarneros</h3>
+            <div class="acciones">
+              <a class="btn btn--rojo" href="tel:[NUMERO_AGUSTIN]">Llamar a Agustín</a>
+              <a class="btn btn--borde" href="https://wa.me/+522761332394" target="_blank" rel="noopener">WhatsApp</a>
+            </div>
+          </article>
+          <article class="card">
+            <h3>Ignacio Herrera</h3>
+            <div class="acciones">
+              <a class="btn btn--rojo" href="tel:[NUMERO_NACHO]">Llamar a Ignacio</a>
+              <a class="btn btn--borde" href="https://wa.me/+522761024913" target="_blank" rel="noopener">WhatsApp</a>
+            </div>
+          </article>
+        </div>
+
+        
+
+  <footer class="footer">
+    <div class="wrap footer__inner">
+      <strong>DIESEL GUARNEROS</strong>
+      <span>Estamos a tu servicio </span>
+      <span>&copy; <span id="anio">2026</span> Derechos reservados a Diego Castillo Hernandez</span>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
