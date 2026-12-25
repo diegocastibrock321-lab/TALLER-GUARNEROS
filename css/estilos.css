@@ -243,3 +243,11 @@ p { margin: 0 0 1em; }
 /* Navegación: que no se parta en dos líneas */
 .nav__logo, .nav__menu a { white-space: nowrap; }
 .nav__menu { gap: 1.4rem; }
+
+/* Buscador de un solo campo */
+.formulario--codigo { grid-template-columns: 1fr auto; }
+.ayuda { margin: 1rem 0 0; color: var(--metal); font-size: .95rem; max-width: 60ch; }
+.ayuda strong { color: var(--hueso); }
+.ayuda a { color: var(--hueso); }
+.ayuda--aviso { border-left: 3px solid var(--rojo); padding-left: .8rem; }
+@media (max-width: 960px) { .formulario--codigo { grid-template-columns: 1fr; } }

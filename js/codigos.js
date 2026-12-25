@@ -107,17 +107,21 @@
   /* ---- Elementos de la página ---- */
   var form = document.getElementById('form-codigo');
   if (!form) return;
-  var inSpn = document.getElementById('in-spn');
-  var inFmi = document.getElementById('in-fmi');
+  var inCodigo = document.getElementById('in-codigo');
   var salida = document.getElementById('resultado-codigo');
 
-  /* Llenar la lista de FMI */
-  Object.keys(FMI).forEach(function (k) {
-    var op = document.createElement('option');
-    op.value = k;
-    op.textContent = k + ' – ' + FMI[k].n;
-    inFmi.appendChild(op);
-  });
+  /* Lee el código como lo escriba el usuario:
+     "100/1", "100-1", "100 1", "SPN 100 FMI 1", "SPN100 FMI1"... */
+  function leerCodigo(texto) {
+    var m = String(texto).match(/(\d+)\D+(\d+)/);
+    if (!m) return null;
+    return { spn: parseInt(m[1], 10), fmi: parseInt(m[2], 10) };
+  }
+
+  function error(mensaje) {
+    salida.innerHTML = '<p class="aviso">' + mensaje + '</p>';
+    salida.hidden = false;
+  }
 
   function mostrar(spn, fmi) {
     var s = SPN[spn];
@@ -155,26 +159,26 @@
 
   form.addEventListener('submit', function (e) {
     e.preventDefault();
-    var spn = parseInt(inSpn.value, 10);
-    var fmi = parseInt(inFmi.value, 10);
-    if (isNaN(spn) || spn < 0 || spn > 524287) {
-      salida.innerHTML = '<p class="aviso">Escribe un número SPN válido (por ejemplo 100).</p>';
-      salida.hidden = false;
+    var cod = leerCodigo(inCodigo.value);
+    if (!cod) {
+      error('Escribe el código con dos números, por ejemplo <strong>100/1</strong> (el primero es el SPN y el segundo el FMI).');
       return;
     }
-    if (isNaN(fmi) || !FMI[fmi]) {
-      salida.innerHTML = '<p class="aviso">Elige el tipo de falla (FMI).</p>';
-      salida.hidden = false;
+    if (cod.spn > 524287) {
+      error('Ese número SPN no es válido. Revisa el código que te marcó el escáner.');
       return;
     }
-    mostrar(spn, fmi);
+    if (!FMI[cod.fmi]) {
+      error('El segundo número (FMI) normalmente va de 0 a 19, o es 31. Revisa que lo hayas escrito bien.');
+      return;
+    }
+    mostrar(cod.spn, cod.fmi);
   });
 
   /* Botones de ejemplo */
   document.querySelectorAll('[data-spn]').forEach(function (b) {
     b.addEventListener('click', function () {
-      inSpn.value = b.getAttribute('data-spn');
-      inFmi.value = b.getAttribute('data-fmi');
+      inCodigo.value = b.getAttribute('data-spn') + '/' + b.getAttribute('data-fmi');
       form.dispatchEvent(new Event('submit', { cancelable: true }));
     });
   });
