@@ -105,22 +105,19 @@
     <section class="seccion seccion--alt" id="codigos">
       <div class="wrap">
         <h2>Busca tu código de falla</h2>
-        <p class="seccion__intro">¿Te salió un código en el tablero? Escribe el número SPN y elige el tipo de falla (FMI). Te explicamos qué significa y qué revisar primero.</p>
+        <p class="seccion__intro">Si el escáner o el tablero de tu camión te marcó un código, escríbelo aquí y te explicamos qué significa y qué revisar primero.</p>
 
         <div class="buscador">
-          <form id="form-codigo" class="formulario" novalidate>
+          <form id="form-codigo" class="formulario formulario--codigo" novalidate>
             <div class="campo">
-              <label for="in-spn">SPN (componente)</label>
-              <input id="in-spn" type="number" inputmode="numeric" min="0" max="524287" placeholder="Ej. 100">
-            </div>
-            <div class="campo">
-              <label for="in-fmi">FMI (tipo de falla)</label>
-              <select id="in-fmi">
-                <option value="">Elige el FMI…</option>
-              </select>
+              <label for="in-codigo">Código de falla</label>
+              <input id="in-codigo" type="text" inputmode="text" autocomplete="off" placeholder="Ej. 100/1  o  SPN 100 FMI 1">
             </div>
             <button type="submit" class="btn btn--rojo">Buscar código</button>
           </form>
+
+          <p class="ayuda">¿Cómo leo el código? Son dos números: el <strong>SPN</strong> dice qué componente falla y el <strong>FMI</strong> dice qué tipo de falla es. Por ejemplo, <strong>SPN 100 / FMI 1</strong> se escribe <strong>100/1</strong>.</p>
+          <p class="ayuda ayuda--aviso">¿No tienes ningún código? No te preocupes: usa el <a href="#prediagnostico">pre-diagnóstico por WhatsApp</a> y cuéntanos qué síntoma tiene tu camión.</p>
 
           <p class="ejemplos">
             Prueba con un ejemplo:
